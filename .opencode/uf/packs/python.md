@@ -3,7 +3,7 @@ pack_id: python
 language: Python
 version: 1.0.0
 ---
-<!-- scaffolded by uf v0.16.0 -->
+<!-- scaffolded by uf vdev -->
 
 # Convention Pack: Python
 
