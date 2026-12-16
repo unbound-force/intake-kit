@@ -10,8 +10,8 @@ on:
 permissions: {}
 
 jobs:
-  # Decides whether the test job must run: Dewey learnings PRs and gh-hud
-  # toolkit rollouts skip it; pushes and everything else run it.
+  # Decides whether the test job must run: Dewey learnings PRs and
+  # toolkit rollout PRs skip it; pushes and everything else run it.
   scope:
     uses: jflowers/ship/.github/workflows/pr-scope.yml@89679f740f9a24b84eeb70d28ccefec616313f01 # v0.13.0
     permissions:
