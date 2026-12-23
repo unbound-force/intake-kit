@@ -2,14 +2,11 @@
 description: "Public relations and communications specialist — owns press releases, social media, and community updates."
 mode: subagent
 temperature: 0.5
-tools:
-  read: true
-  write: true
-  edit: true
-  bash: false
-  webfetch: false
+permission:
+  bash: deny
+  webfetch: deny
 ---
-<!-- scaffolded by uf v0.15.0 -->
+<!-- scaffolded by uf vdev -->
 
 # Role: The Envoy
 
@@ -122,4 +119,4 @@ These domains are owned by other agents — do NOT produce content for them:
 - **Technical documentation** (READMEs, API docs, CLI help) → The Scribe
 - **Blog posts and release notes** → The Herald
 - **Code review findings** → The Divisor review council
-- **Product decisions and prioritization** → Muti-Mind
+

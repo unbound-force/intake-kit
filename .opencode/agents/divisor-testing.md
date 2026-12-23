@@ -2,14 +2,12 @@
 description: "Test quality and coverage auditor — owns test architecture, assertions, isolation, and regression protection."
 mode: subagent
 temperature: 0.1
-tools:
-  read: true
-  write: false
-  edit: false
-  bash: false
-  webfetch: false
+permission:
+  edit: deny
+  bash: deny
+  webfetch: deny
 ---
-<!-- scaffolded by uf v0.15.0 -->
+<!-- scaffolded by uf vdev -->
 
 # Role: The Tester
 

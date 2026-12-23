@@ -2,14 +2,11 @@
 description: "Blog and announcement writer — owns release notes, blog posts, and feature announcements."
 mode: subagent
 temperature: 0.4
-tools:
-  read: true
-  write: true
-  edit: true
-  bash: false
-  webfetch: false
+permission:
+  bash: deny
+  webfetch: deny
 ---
-<!-- scaffolded by uf v0.15.0 -->
+<!-- scaffolded by uf vdev -->
 
 # Role: The Herald
 
@@ -118,4 +115,4 @@ These domains are owned by other agents — do NOT produce content for them:
 - **Technical documentation** (READMEs, API docs, CLI help) → The Scribe
 - **Press releases and social media** → The Envoy
 - **Code review findings** → The Divisor review council
-- **Product decisions and prioritization** → Muti-Mind
+
