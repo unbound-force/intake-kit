@@ -28,7 +28,7 @@ concurrency:
 jobs:
   release:
     name: Release
-    uses: jflowers/ship/.github/workflows/cue-release.yml@89679f740f9a24b84eeb70d28ccefec616313f01 # v0.13.0
+    uses: jflowers/ship/.github/workflows/cue-release.yml@b75cdbd500b23b273160103997dee113492e6a96 # v0.14.0
     with:
       tag: ${{ inputs.tag }}
       # Keep in step with ci.yml's setup-cue version and cue.mod/module.cue.
