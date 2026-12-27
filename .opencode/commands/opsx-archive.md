@@ -194,9 +194,9 @@ In both branches, never create the root as a side effect: do not run `openspec i
    - If yes: Fail with error, suggest renaming existing archive or using different date
    - If no: Move `changeRoot` to the archive directory
 
-   ```bash
-   mv "<changeRoot>" "<planningHome.changesDir>/archive/<target-name>"
-   ```
+    ```bash
+    mv "<changeRoot>" "<planningHome.changesDir>/archive/<target-name>"
+    ```
 
 5a. **Return to main branch**
 
